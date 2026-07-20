@@ -2,8 +2,8 @@
 
 iPhoneアプリ「エモカメ（EmoCame）」のプライバシーポリシーと利用規約を公開するためのリポジトリです。
 
-- プライバシーポリシー: [日本語](https://GITHUB_USER.github.io/emocame-legal/privacy-ja.html) / [English](https://GITHUB_USER.github.io/emocame-legal/privacy-en.html)
-- 利用規約: [日本語](https://GITHUB_USER.github.io/emocame-legal/terms-ja.html) / [English](https://GITHUB_USER.github.io/emocame-legal/terms-en.html)
+- プライバシーポリシー: [日本語](https://gatorpanicfactory.github.io/emocame-legal/privacy-ja.html) / [English](https://gatorpanicfactory.github.io/emocame-legal/privacy-en.html)
+- 利用規約: [日本語](https://gatorpanicfactory.github.io/emocame-legal/terms-ja.html) / [English](https://gatorpanicfactory.github.io/emocame-legal/terms-en.html)
 
 ## 更新方法
 
